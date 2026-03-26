@@ -1,0 +1,219 @@
+SITE TEST CASES
+Project: Portfolio Website
+Date: 26-Mar-2026
+
+==================================================
+1. TEST OBJECTIVE
+==================================================
+Validate the functionality, UI behavior, responsiveness, and basic accessibility of the portfolio website.
+
+==================================================
+2. TEST ENVIRONMENT
+==================================================
+OS: Windows
+Browsers: Chrome, Edge, Firefox
+Screen Sizes:
+- Desktop: 1920x1080
+- Tablet: 768x1024
+- Mobile: 375x812
+
+==================================================
+3. PRECONDITIONS
+==================================================
+1) Project files are available locally
+2) index.html opens successfully in browser
+3) CSS and JS files are linked correctly
+
+==================================================
+4. FUNCTIONAL TEST CASES
+==================================================
+
+TC-SITE-001: Home Page Load
+Priority: Critical
+Steps:
+1) Open index.html in browser
+Expected Result:
+- Page loads without errors
+- Main sections are visible
+
+TC-SITE-002: Navigation Menu Links
+Priority: High
+Steps:
+1) Click each navigation link
+Expected Result:
+- Each link scrolls/navigates to correct section
+
+TC-SITE-003: CTA/Button Functionality
+Priority: High
+Steps:
+1) Click all buttons (e.g., Contact, Projects, Resume)
+Expected Result:
+- Correct action is triggered (scroll, link open, download, etc.)
+
+TC-SITE-004: External Links
+Priority: Medium
+Steps:
+1) Click GitHub/LinkedIn/other external links
+Expected Result:
+- Correct URL opens
+- No broken links
+
+TC-SITE-005: Contact Section Data
+Priority: Medium
+Steps:
+1) Verify email/phone/social details shown on page
+Expected Result:
+- Contact info is visible and correct format
+
+==================================================
+5. UI/ANIMATION TEST CASES
+==================================================
+
+TC-SITE-006: Initial Load Animation
+Priority: Medium
+Steps:
+1) Reload the page
+2) Observe hero/content entrance effects
+Expected Result:
+- Smooth animation on load
+- No flicker or layout jump
+
+TC-SITE-007: Scroll Reveal Animation
+Priority: Medium
+Steps:
+1) Scroll slowly through all sections
+Expected Result:
+- Elements animate when entering viewport
+- Animation triggers once as intended
+
+TC-SITE-008: Hover Effects on Cards/Buttons
+Priority: Medium
+Steps:
+1) Hover over cards/buttons/interactive elements
+Expected Result:
+- Visual feedback appears (lift, color, glow, etc.)
+- No overlap or visual breakage
+
+TC-SITE-009: Reduced Motion Support
+Priority: Low
+Steps:
+1) Enable OS/browser reduced motion preference
+2) Reload page
+Expected Result:
+- Motion is minimized/disabled as designed
+
+==================================================
+6. RESPONSIVE TEST CASES
+==================================================
+
+TC-SITE-010: Desktop Layout Check
+Priority: High
+Steps:
+1) Open on desktop resolution
+Expected Result:
+- Proper spacing, alignment, and readable text
+
+TC-SITE-011: Tablet Layout Check
+Priority: High
+Steps:
+1) Resize to tablet dimensions
+Expected Result:
+- Sections remain aligned
+- No clipped text or overlapping elements
+
+TC-SITE-012: Mobile Layout Check
+Priority: Critical
+Steps:
+1) Resize to mobile dimensions
+2) Scroll entire page
+Expected Result:
+- Mobile-friendly layout
+- Navigation usable
+- Text readable without horizontal scroll
+
+TC-SITE-013: Image/Asset Scaling
+Priority: Medium
+Steps:
+1) Check all images/icons across screen sizes
+Expected Result:
+- Assets scale correctly
+- No distortion or overflow
+
+==================================================
+7. BASIC ACCESSIBILITY TEST CASES
+==================================================
+
+TC-SITE-014: Keyboard Navigation
+Priority: High
+Steps:
+1) Navigate using Tab/Shift+Tab
+2) Activate controls using Enter/Space
+Expected Result:
+- All interactive elements are reachable and usable
+
+TC-SITE-015: Focus Visibility
+Priority: Medium
+Steps:
+1) Tab through page controls
+Expected Result:
+- Clear visible focus indicator on active element
+
+TC-SITE-016: Color Contrast Spot Check
+Priority: Medium
+Steps:
+1) Inspect text on backgrounds in all sections
+Expected Result:
+- Text is readable with sufficient contrast
+
+==================================================
+8. PERFORMANCE/SANITY TEST CASES
+==================================================
+
+TC-SITE-017: Console Error Check
+Priority: High
+Steps:
+1) Open browser DevTools console
+2) Reload page
+Expected Result:
+- No JavaScript errors in console
+
+TC-SITE-018: Asset Load Sanity
+Priority: Medium
+Steps:
+1) Open Network tab and reload
+Expected Result:
+- CSS/JS/assets load successfully
+- No 404 for required files
+
+==================================================
+9. EXIT CRITERIA
+==================================================
+1) All Critical and High priority test cases pass
+2) No blocking UI/functionality defects
+3) No console errors affecting user flow
+
+==================================================
+10. DEFECT TEMPLATE
+==================================================
+Defect ID:
+Title:
+Severity: Critical / High / Medium / Low
+Test Case ID:
+Steps to Reproduce:
+Expected Result:
+Actual Result:
+Browser/Device:
+Screenshot/Video:
+Status:
+
+==================================================
+11. TEST EXECUTION SUMMARY
+==================================================
+Execution Date:
+Executed By:
+Total Cases:
+Passed:
+Failed:
+Blocked:
+Overall Result: PASS / FAIL
+Remarks:
